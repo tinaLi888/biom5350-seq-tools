@@ -1,4 +1,15 @@
 # biom5350-seq-tools
-biom 5350 github in class
-Edited on GitHub to test git pull
-Work in progress - not ready to commit
+
+Sequence utilities for BIOM5350.
+
+## Usage
+
+```bash
+python gc_content.py example.fasta
+```
+
+## Output
+
+For each sequence in the FASTA file, the script prints its name, length, GC content, AT content, and a mean GC content across all sequences.
+
+Created by Tina Li for BIOM5350.
